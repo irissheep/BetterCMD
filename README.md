@@ -1,0 +1,2 @@
+# BetterCMD
+improve your cmd
